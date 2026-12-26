@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Новым 2027 Годом и Рождеством!</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="snowCanvas"></canvas>
+
+    <!-- Гирлянда -->
+    <div class="garland" id="garland"></div>
+
+    <!-- Карточка поздравления -->
+    <main class="card">
+        <div class="decor-icons">🎄 ✨ 🥂</div>
+        <div class="badge">2027 • Счастливых праздников</div>
+        <h1>С Новым Годом и Рождеством!</h1>
+        <div class="recipient" id="recipientDisplay">Дорогие друзья и близкие!</div>
+        
+        <p class="message" id="wishText">
+            Пусть наступающий 2027 год принесёт в ваш дом свет рождественской звезды, тепло уютных вечеров и радость новых открытий. Желаю крепкого здоровья, вдохновения, исполнения самых заветных желаний и рядом тех, с кем хочется делиться счастьем!
+        </p>
+
+        <div class="controls">
+            <button class="btn-primary" id="nextWishBtn">✨ Другое пожелание</button>
+            <button class="btn-secondary" id="toggleNameBtn">✍️ Вписать имя</button>
+            <button class="btn-secondary" id="copyLinkBtn">🔗 Скопировать ссылку</button>
+        </div>
+
+        <div class="personalize-box" id="personalizeBox">
+            <input type="text" id="nameInput" placeholder="Например: Дорогая мама!">
+            <button class="btn-primary" id="applyNameBtn">Применить</button>
+        </div>
+    </main>
+
+    <div class="toast" id="toast">Ссылка скопирована! Отправьте её близким 🎁</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
